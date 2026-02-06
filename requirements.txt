@@ -1,0 +1,7 @@
+streamlit
+pandas
+matplotlib
+langchain
+langchain_ollama
+langchain_experimental
+langgraph
